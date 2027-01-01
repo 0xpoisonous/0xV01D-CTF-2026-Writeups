@@ -9,6 +9,7 @@ Writeups from **mast3rm1nds** for the 0xV01D CTF 2026 Qualifiers.
 - [The Broken Game](crypto/the-broken-game/README.md)
 
 ## Pwn
+- [Borrowed Handle](pwn/borrowed-handle/README.md)
 - [Heap Cathedral](pwn/heap-cathedral/README.md)
 - [Kernel Mirage](pwn/kernel-mirage/README.md)
 
