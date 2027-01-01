@@ -126,9 +126,9 @@ So the final move is `g3g4` and the flag is:
 0xV01D{f4f5_d5f1_f1g3_g3g4}
 ```
 
-## Step 4 — Run the verifier
+## Step 4 — Run the checker
 
-I used `python-chess` to confirm the result:
+The finished checker is [check_mate.py](check_mate.py). I used `python-chess` to confirm the result:
 
 ```python
 import chess
