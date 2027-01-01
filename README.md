@@ -13,4 +13,7 @@ Writeups from **mast3rm1nds** for the 0xV01D CTF 2026 Qualifiers.
 - [Heap Cathedral](pwn/heap-cathedral/README.md)
 - [Kernel Mirage](pwn/kernel-mirage/README.md)
 
+## Forensics
+- [Night Shift — After the Controller Swap](forensics/after-the-controller-swap/README.md)
+
 Each challenge folder holds **writeup.md** (the detailed solve), **flag.txt**, and any solver or helper files.
