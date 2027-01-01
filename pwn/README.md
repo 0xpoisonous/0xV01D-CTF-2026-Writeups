@@ -1,3 +1,3 @@
 # Pwn
 
-- [Kernel Mirage](kernel-mirage/README.md) — hard
+- [Kernel Mirage](kernel-mirage/README.md)

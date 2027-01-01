@@ -3,12 +3,12 @@
 Writeups from **mast3rm1nds** for the 0xV01D CTF 2026 Qualifiers.
 
 ## Web
-- [Vesper](web/vesper/README.md) — 500 pts
+- [Vesper](web/vesper/README.md)
 
 ## Crypto
-- [The Broken Game](crypto/the-broken-game/README.md) — medium
+- [The Broken Game](crypto/the-broken-game/README.md)
 
 ## Pwn
-- [Kernel Mirage](pwn/kernel-mirage/README.md) — hard
+- [Kernel Mirage](pwn/kernel-mirage/README.md)
 
 Each challenge folder holds **writeup.md** (the detailed solve), **flag.txt**, and any solver or helper files.

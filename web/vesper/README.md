@@ -1,6 +1,6 @@
 # Vesper
 
-**Category:** Web · **Points:** 500
+**Category:** Web ·
 
 A pixel-art boss game hides a 23-letter oath. Four bell responses, response headers and a constrained 8×8 path lead to the answer.
 

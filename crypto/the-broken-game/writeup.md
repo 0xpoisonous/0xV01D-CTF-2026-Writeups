@@ -3,8 +3,6 @@ title: "The Broken Game"
 ctf: "0xV01D CTF 2026 Qualifiers"
 date: 2026-12-31
 category: crypto
-difficulty: medium
-points: 435
 flag_format: "0xV01D{move1_move2_move3_move4}"
 author: "0xpoisonous"
 team: "mast3rm1nds"

@@ -1,6 +1,6 @@
 # Kernel Mirage
 
-**Category:** Pwn · **Points:** 175
+**Category:** Pwn ·
 
 Twelve rounds of affine register operations. A meet-in-the-middle search finds a 240-number interleaving schedule.
 

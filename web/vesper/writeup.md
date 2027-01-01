@@ -3,7 +3,6 @@ title: "Vesper"
 ctf: "0xV01D CTF 2026 Qualifiers"
 date: 2026-12-31
 category: web
-points: 500
 flag_format: "0xV01D{...}"
 author: "0xpoisonous"
 team: "mast3rm1nds"
