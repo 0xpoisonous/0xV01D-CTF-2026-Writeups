@@ -11,7 +11,7 @@ flag: "0xV01D{QWJ33nW3WJtpWt3JWWt7QJQWJ3J3nnn37QJ3p3pnJQpJ777WnppJQ3W7nWJ7ppQpQn
 
 # The Last Choir
 
-**Category:** Reverse — 500 pts  
+**Category:** Reverse  
 **Team:** mast3rm1nds · **Writeup by:** 0xpoisonous  
 **Flag:** `0xV01D{QWJ33nW3WJtpWt3JWWt7QJQWJ3J3nnn37QJ3p3pnJQpJ777WnppJQ3W7nWJ7ppQpQnQnWJ37JpQ7tpt}`
 

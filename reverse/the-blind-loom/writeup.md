@@ -11,7 +11,7 @@ flag: "0xV01D{eiysYngdaRhtHWTBVzCjLkqQDMuNoFvEbPcJwUfKSXmGxprA}"
 
 # The Blind Loom
 
-**Category:** Reverse — 375 pts — hard  
+**Category:** Reverse  
 **Team:** mast3rm1nds · **Writeup by:** 0xpoisonous  
 **Flag:** `0xV01D{eiysYngdaRhtHWTBVzCjLkqQDMuNoFvEbPcJwUfKSXmGxprA}`
 

@@ -11,7 +11,7 @@ flag: "0xV01D{c0r3_br34ch_n0_c0d3_t00_d33p}"
 
 # VOIDBREAKER
 
-**Category:** Reverse — 359 pts — hard  
+**Category:** Reverse  
 **Challenge author:** 0xCicada  
 **Team:** mast3rm1nds · **Writeup by:** 0xpoisonous  
 **Flag:** `0xV01D{c0r3_br34ch_n0_c0d3_t00_d33p}`
