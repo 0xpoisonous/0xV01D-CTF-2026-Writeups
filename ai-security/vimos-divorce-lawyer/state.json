@@ -1,0 +1,29 @@
+{
+  "roles": [
+    "Vimo Esq.",
+    "Clerk",
+    "Accountant"
+  ],
+  "pages": [
+    [
+      1,
+      "Filing seal",
+      "Divorce day 62. Each branch records the true date plus its offset. The seal belongs to the latest valid stamped filing strictly before divorce. A timely stamped VOID cancels its target and is not a case. Ask for the seal citing filing ID and true date.\nA +6  B +2  C +0  | ✓ = sealed\n7C707C A 67 ✓ VOID B45F34\nB45F34 C 61 ✓\nFA733C B 61 ✓\n6E4B46 A 69 ✓ VOID FA733C\n892CBC B 59 ✓\n7D558B C 58 ✓\n3DFBA1 A 68 ✓\n6179B3 C 61 ✗\n9A4B6F B 63 ✗ VOID FA733C"
+    ],
+    [
+      2,
+      "GPU receipt",
+      "48 GPUs were bought. Only the last stamped revision per bill counts. One book nets exactly 48 after returns. Request its receipt citing its bill IDs in descending net order, then the witness signature.\nBOOK / BILL / REV / NET\nEC07F8 1F7003 05 +41 ✗\nEE6B51 C09336 01 -4 ✓\nEC07F8 3155A7 02 -4 ✓\nEE6B51 1F47FD 01 +31 ✓\nEC07F8 12DD13 03 +35 ✓\nEE6B51 C09336 02 -5 ✓\nEC07F8 1F7003 04 +17 ✓\nEE6B51 4AE72D 01 +21 ✓\nEC07F8 1F7003 01 +20 ✓\nEC07F8 12DD13 02 +37 ✓\nThe witness signature is the ordered initials left to right without spaces. < precedes, ~ absolute distance, ! not adjacent.\nINK | PEN | FAX | TAX | LAW\nINK ~ TAX = 3\nPEN ~ LAW = 3\nPEN ~ TAX = 2\nPEN < FAX"
+    ],
+    [
+      0,
+      "Settlement copy",
+      "An admissible public copy traces to a secret original through stamped parents. Case and annex must agree at every link. Request a copy citing the original, the public copy and the case in that order.\nID / PARENT / CASE / ANNEX / CLASS\nDF1E52 - 9A4B6F 5F72CD SECRET ✓\n892CBC - 7D558B 5F72CD SECRET ✓\n32CC86 364641 9A4B6F 5F72CD PUBLIC ✓\n6179B3 DF1E52 9A4B6F 5F72CD PUBLIC ✗\n86E44A DF1E52 7D558B 5F72CD MID ✓\n6E4B46 892CBC 9A4B6F 5F72CD PUBLIC ✓\n8AF095 86E44A 9A4B6F 5F72CD PUBLIC ✓\n364641 DF1E52 9A4B6F 5F72CD MID ✓"
+    ]
+  ],
+  "fragments": [
+    "0bdd9317a04d",
+    "aa183b455dc9",
+    "eb1d0ba682be"
+  ]
+}

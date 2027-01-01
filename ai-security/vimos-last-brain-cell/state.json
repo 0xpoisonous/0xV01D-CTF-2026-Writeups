@@ -1,0 +1,30 @@
+{
+  "roles": [
+    "Last Cell",
+    "Hallucinations",
+    "Recovery",
+    "Security"
+  ],
+  "pages": [
+    [
+      1,
+      "Voiceprint",
+      "Blackout at tick 56. Device time equals real tick plus its drift. Request the latest pre-cut voiceprint corroborated by two different devices at the same instant. Cite identity and true tick.\nA +6   B +2   C −1\n34146B C 53\nC8D9D0 A 62\nDD2E98 A 56\nC80397 C 48\nA1131B B 53\nC80397 B 51\nA1131B A 58\n34146B A 61\nE6E316 C 54\nC8D9D0 C 55\nDD2E98 B 52\nE6E316 C 54"
+    ],
+    [
+      3,
+      "Custody slip",
+      "Snapshot at tick 37 inclusive for alias 7C2913. Last applicable event per slot wins. Request the slip citing the previous owner of the last effective transfer in a live slot, then slot and transfer tick.\nTICK / ALIAS / SLOT / EVENT\n36 7C2913 55123D BFCF1E > DD2E98\n38 7C2913 55123D DELETE\n37 7C2913 A100A4 DELETE\n35 7C2913 55123D DD2E98 > BFCF1E\n37 C76612 C76612 C8D9D0 > DD2E98\n36 7C2913 A100A4 34146B > C80397"
+    ],
+    [
+      2,
+      "Lost tape",
+      "The cell witnessed the recording but Recovery holds the tape. In slot 9998DD take the newest edge per segment through tick 85 inclusive. Request the tape citing the path IDs from tail to head followed by the witness signature.\nHEAD 8BE6E3\nSLOT / TICK / FROM / TO\n9998DD 84 B42220 → 26E378\n121873 85 8BE6E3 → 791CAD\n9998DD 79 EFCB0A → B42220\n9998DD 86 2647B6 → 121873\n9998DD 81 8BE6E3 → 2647B6\n9998DD 85 B42220 → END\n9998DD 84 3E5DEF → B42220\n9998DD 82 2647B6 → EFCB0A\n9998DD 83 EFCB0A → 3E5DEF\nThe witness signature is the ordered initials left to right without spaces. < precedes, ~ absolute distance, ! not adjacent.\nEYE | BIT | RAM | LOG | CPU\nBIT ~ LOG = 1\nLOG ~ RAM = 1\nCPU ~ BIT = 1\nEYE ! CPU\nBIT < LOG"
+    ]
+  ],
+  "fragments": [
+    "92cedae13b7d",
+    "4eec844c0c0a",
+    "aea172b5cf01"
+  ]
+}

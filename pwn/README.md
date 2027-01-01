@@ -1,5 +1,5 @@
 # Pwn
 
-- [Borrowed Handle](borrowed-handle/README.md)
-- [Heap Cathedral](heap-cathedral/README.md)
-- [Kernel Mirage](kernel-mirage/README.md)
+- [BORROWED HANDLE](borrowed-handle/)
+- [Heap Cathedral](heap-cathedral/)
+- [Kernel Mirage](kernel-mirage/)
