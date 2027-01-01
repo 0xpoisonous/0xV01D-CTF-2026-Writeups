@@ -11,4 +11,4 @@ Writeups from **mast3rm1nds** for the 0xV01D CTF 2026 Qualifiers.
 ## Pwn
 - [Kernel Mirage](pwn/kernel-mirage/README.md) — hard
 
-Each challenge folder holds the writeup and the script or helper files that were used for the solve.
+Each challenge folder holds **writeup.md** (the detailed solve), **flag.txt**, and any solver or helper files.
